@@ -5,4 +5,12 @@
     "package_name": "ar.menuario.app",
     "sha256_cert_fingerprints": ["8B:34:BC:61:AA:8A:92:75:72:03:14:23:FF:96:25:D5:E9:42:94:C9:D3:9E:4B:22:B7:77:97:63:70:11:DA:B7"]
   }
+},
+{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.camino.corazon",
+    "sha256_cert_fingerprints": ["16:70:30:78:00:24:20:CC:3D:A8:17:A7:6B:D9:7B:D4:48:AB:8F:BB:A9:A0:06:A8:5B:ED:D6:1D:87:A5:83:2D"]
+  }
 }]
